@@ -1,14 +1,17 @@
-Welcome to the biojs3 wiki!
-
+```
 <biojs-is-fun date=”2015-07-04” />
+```
 
-communication: slack?
+### TODOS
 
-TODOS
-* invite ppl from BioJS mailing list (seb)
 * assign tasks
 
-Points
+Open tasks
+--------
+
+This is a brainstormed list of everything that needs to be done for BioJS3 - feel free to add more points.
+Our [Roadmap](https://github.com/biojs/biojs3/wiki/Roadmap) is here.
+
 * Support BioJS Examples on the registry
 * Create a basic Web Component Example
  -  Web components as the base
