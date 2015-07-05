@@ -37,9 +37,9 @@ Points
   	- simple
   	- no dependencies
   	- easy to use
-	- developers
-		- structure / standards ?
-		- API ? (some abstractions)
+  - developers
+	- structure / standards ?
+	- API ? (some abstractions)
 	- etc
 * License ?
 	- MIT vs BSD? (BSD seems to be the most industry friendly)
